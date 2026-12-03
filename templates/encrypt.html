@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Encrypt Image</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #ccc;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            margin: 12px 0 20px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back {
+            background: #64748b;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🔒 Secure Image Encryption</h1>
+    </div>
+
+    <div class="container">
+
+        <h2>Encrypt Your Image</h2>
+
+        <form action="/encrypt" method="POST" enctype="multipart/form-data">
+
+            <label>Select an image:</label>
+
+            <input type="file" name="image" accept="image/*" id="imageInput" required>
+
+            <br>
+
+            <img id="imagePreview" src="" alt="Image Preview"
+                style="display:none; max-width:300px; max-height:250px; margin:15px auto; border-radius:8px;">
+
+            <label>Enter encryption key:</label>
+
+            <input type="password" name="key" placeholder="Enter encryption key" required>
+
+            <button type="submit">
+                🔒 Encrypt Image
+            </button>
+
+            <button type="button" class="back" onclick="window.location.href='/dashboard'">
+                Back
+            </button>
+
+        </form>
+
+    </div>
+    <script>
+        document.getElementById("imageInput").addEventListener("change", function (event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById("imagePreview");
+
+            if (file) {
+                preview.src = URL.createObjectURL(file);
+                preview.style.display = "block";
+            } else {
+                preview.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+.header {
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.logout {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    padding: 10px 20px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background: #b91c1c;
+}
+
+.delete {
+    float: right;
+    padding: 8px 15px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: #b91c1c;
+}
+
+.file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 10px 0;
+    background: #f1f5f9;
+    border-radius: 6px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.download {
+    padding: 8px 15px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.download:hover {
+    background: #1d4ed8;
+}
+
+.delete {
+    padding: 8px 15px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: #b91c1c;
+}

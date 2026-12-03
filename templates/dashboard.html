@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Secure Image Encryption Dashboard</title>
+    <!-- Project Information -->
+    <div class="card">
+        <div class="icon">📘</div>
+
+        <h3>Project Information</h3>
+
+        <p>
+            Learn how image encryption and decryption work in this system.
+        </p>
+
+        <button onclick="window.location.href='/project-info'">
+            View Information
+        </button>
+    </div>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        /* Header */
+        .header {
+            height: 75px;
+            background: #1e293b;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 35px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        .logout {
+            background: #dc2626;
+            color: white;
+            border: none;
+            padding: 11px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .logout:hover {
+            background: #b91c1c;
+        }
+
+        /* Main */
+        .container {
+            max-width: 1200px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            font-size: 30px;
+            margin: 0 0 8px;
+        }
+
+        .welcome p {
+            color: #64748b;
+            font-size: 16px;
+            margin: 0;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 28px 22px;
+            min-height: 260px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e2e8f0;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .icon {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin: 0 0 12px;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.5;
+            min-height: 48px;
+        }
+
+        .card button {
+            margin-top: 18px;
+            padding: 11px 24px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .card button:hover {
+            background: #1d4ed8;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* Smaller screens */
+        @media (max-width: 950px) {
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .header {
+                padding: 0 15px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+
+        <h1>🔐 Secure Image Encryption</h1>
+
+        <button class="logout" onclick="window.location.href='/'">
+            🚪 Logout
+        </button>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <div class="welcome">
+            <h2>Welcome!</h2>
+            <p>
+                Manage your images securely using encryption and decryption.
+            </p>
+        </div>
+
+
+        <div class="cards">
+
+            <!-- Encrypt -->
+            <div class="card">
+                <div class="icon">🔒</div>
+
+                <h3>Encrypt Image</h3>
+
+                <p>
+                    Secure your image by converting it into an encrypted file.
+                </p>
+
+                <button onclick="window.location.href='/encrypt'">
+                    Encrypt
+                </button>
+            </div>
+
+
+            <!-- Decrypt -->
+            <div class="card">
+                <div class="icon">🔓</div>
+
+                <h3>Decrypt Image</h3>
+
+                <p>
+                    Restore your encrypted image using the correct key.
+                </p>
+
+                <button onclick="window.location.href='/decrypt'">
+                    Decrypt
+                </button>
+            </div>
+
+
+            <!-- History -->
+            <div class="card">
+                <div class="icon">📜</div>
+
+                <h3>Encryption History</h3>
+
+                <p>
+                    View and manage your previously encrypted files.
+                </p>
+
+                <button onclick="window.location.href='/history'">
+                    History
+                </button>
+            </div>
+
+
+            <!-- Security -->
+            <div class="card">
+                <div class="icon">🛡️</div>
+
+                <h3>Security</h3>
+
+                <p>
+                    Learn about the security features used in this system.
+                </p>
+
+                <button onclick="window.location.href='/security'">
+                    Security
+                </button>
+            </div>
+
+        </div>
+
+
+        <div class="footer">
+            🔐 Secure Image Encryption System
+            <br>
+            Protecting your images with secure encryption
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Project Information</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            padding: 22px 35px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 20px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #1e293b;
+        }
+
+        .section p {
+            line-height: 1.7;
+            color: #475569;
+        }
+
+        .steps {
+            padding-left: 20px;
+            line-height: 2;
+            color: #475569;
+        }
+
+        .technology {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .tech {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .back {
+            display: block;
+            margin: 25px auto;
+            padding: 12px 25px;
+            background: #64748b;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .back:hover {
+            background: #475569;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>📘 Secure Image Encryption - Project Information</h1>
+    </div>
+
+
+    <div class="container">
+
+        <!-- About Project -->
+        <div class="section">
+
+            <h2>🔐 About the Project</h2>
+
+            <p>
+                Secure Image Encryption is a web-based application
+                designed to protect image files from unauthorized access.
+                The system converts an original image into an encrypted
+                file using a secret encryption key.
+            </p>
+
+            <p>
+                Only a person who has the correct key can decrypt the
+                encrypted file and recover the original image.
+            </p>
+
+        </div>
+
+
+        <!-- How Encryption Works -->
+        <div class="section">
+
+            <h2>⚙️ How Encryption Works</h2>
+
+            <ol class="steps">
+
+                <li>
+                    The user selects an image from the computer.
+                </li>
+
+                <li>
+                    The user enters an encryption key.
+                </li>
+
+                <li>
+                    The system converts the key into a secure encryption key.
+                </li>
+
+                <li>
+                    The image data is encrypted using Fernet symmetric encryption.
+                </li>
+
+                <li>
+                    The encrypted data is saved as an <b>.enc</b> file.
+                </li>
+
+                <li>
+                    The encrypted file can be downloaded and stored securely.
+                </li>
+
+            </ol>
+
+        </div>
+
+
+        <!-- How Decryption Works -->
+        <div class="section">
+
+            <h2>🔓 How Decryption Works</h2>
+
+            <ol class="steps">
+
+                <li>
+                    The user selects the encrypted <b>.enc</b> file.
+                </li>
+
+                <li>
+                    The user enters the same key used during encryption.
+                </li>
+
+                <li>
+                    The system generates the encryption key from the entered key.
+                </li>
+
+                <li>
+                    Fernet verifies and decrypts the encrypted data.
+                </li>
+
+                <li>
+                    The original image is restored.
+                </li>
+
+                <li>
+                    The restored image can then be downloaded.
+                </li>
+
+            </ol>
+
+        </div>
+
+
+        <!-- Technology -->
+        <div class="section">
+
+            <h2>💻 Technologies Used</h2>
+
+            <div class="technology">
+
+                <div class="tech">
+                    <b>Python</b><br>
+                    Used for the application logic.
+                </div>
+
+                <div class="tech">
+                    <b>Flask</b><br>
+                    Used to create the web application.
+                </div>
+
+                <div class="tech">
+                    <b>HTML & CSS</b><br>
+                    Used to create the user interface.
+                </div>
+
+                <div class="tech">
+                    <b>Cryptography</b><br>
+                    Used for Fernet encryption and decryption.
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Security -->
+        <div class="section">
+
+            <h2>🛡️ Security Features</h2>
+
+            <p>
+                The application uses Fernet symmetric encryption.
+                The encrypted file cannot be successfully decrypted
+                without the correct key.
+            </p>
+
+            <p>
+                Encrypted files are stored separately in the
+                <b>encrypted</b> folder and can be downloaded or
+                deleted through the History page.
+            </p>
+
+        </div>
+
+
+        <button class="back" onclick="window.location.href='/dashboard'">
+
+            ← Back to Dashboard
+
+        </button>
+
+    </div>
+
+</body>
+
+</html>

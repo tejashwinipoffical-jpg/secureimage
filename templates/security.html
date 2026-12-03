@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Security</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #ccc;
+        }
+
+        .item {
+            padding: 15px;
+            margin: 12px 0;
+            background: #f1f5f9;
+            border-radius: 8px;
+        }
+
+        .back {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #64748b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🛡️ Security</h1>
+    </div>
+
+    <div class="container">
+
+        <h2>Security Information</h2>
+
+        <div class="item">
+            🔐 <strong>Encryption:</strong>
+            Images are encrypted before they are stored.
+        </div>
+
+        <div class="item">
+            🔑 <strong>Password Protection:</strong>
+            A key is required to decrypt an encrypted image.
+        </div>
+
+        <div class="item">
+            🛡️ <strong>Secure Algorithm:</strong>
+            Fernet symmetric encryption is used.
+        </div>
+
+        <div class="item">
+            📁 <strong>Secure Storage:</strong>
+            Encrypted files are stored in the encrypted folder.
+        </div>
+
+        <div class="item">
+            ⚠️ <strong>Important:</strong>
+            Keep your encryption key safe. Without the correct key,
+            the encrypted file cannot be decrypted.
+        </div>
+
+        <button class="back" onclick="window.location.href='/dashboard'">
+            Back to Dashboard
+        </button>
+
+    </div>
+
+</body>
+
+</html>

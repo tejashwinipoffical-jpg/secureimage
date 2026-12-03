@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Decrypt Image</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #ccc;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            margin: 12px 0 20px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back {
+            background: #64748b;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🔓 Secure Image Decryption</h1>
+    </div>
+
+    <div class="container">
+
+        <h2>Decrypt Your Image</h2>
+
+        <form action="/decrypt" method="POST" enctype="multipart/form-data">
+
+            <label>Select encrypted .enc file:</label>
+
+            <input type="file" name="encrypted_file" accept=".enc" required>
+
+            <label>Enter decryption key:</label>
+
+            <input type="password" name="key" placeholder="Enter the same key used for encryption" required>
+
+            <button type="submit">
+                🔓 Decrypt Image
+            </button>
+
+            <button type="button" class="back" onclick="window.location.href='/dashboard'">
+                Back
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
